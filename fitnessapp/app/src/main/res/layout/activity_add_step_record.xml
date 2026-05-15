@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FAFAFA">
+
+    <!-- 标题 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📊 添加步数记录"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- 步数输入 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="步数"
+        android:textSize="13sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/et_step_count"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:hint="请输入步数"
+        android:inputType="number"
+        android:padding="12dp"
+        android:textSize="14sp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- 卡路里输入 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="消耗卡路里（大卡）"
+        android:textSize="13sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/et_step_calorie"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:hint="请输入卡路里"
+        android:inputType="number"
+        android:padding="12dp"
+        android:textSize="14sp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- 日期选择 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="记录日期"
+        android:textSize="13sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/et_record_date"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:hint="点击选择日期"
+        android:inputType="none"
+        android:focusable="false"
+        android:clickable="true"
+        android:padding="12dp"
+        android:textSize="14sp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- 提示信息 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#E8F5E9"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💡"
+            android:textSize="16sp"
+            android:layout_marginEnd="8dp"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="也可在主界面手动输入步数"
+            android:textSize="12sp"
+            android:textColor="#2E7D32"/>
+
+    </LinearLayout>
+
+    <!-- 保存按钮 - 【完全重设计】 -->
+    <Button
+        android:id="@+id/btn_save_step"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="✅ 保存记录"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:layout_marginBottom="24dp"
+        android:singleLine="true"
+        android:ellipsize="none"/>
+
+    <!-- 快速参考 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⏱️ 快速计算参考"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#FF9800"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="• 1000步 ≈ 40大卡\n• 5000步 ≈ 200大卡\n• 10000步 ≈ 400大卡"
+        android:textSize="11sp"
+        android:textColor="#999999"
+        android:lineSpacingExtra="4dp"/>
+
+</LinearLayout>

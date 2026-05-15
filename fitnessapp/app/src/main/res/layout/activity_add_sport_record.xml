@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FAFAFA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="添加运动记录"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- 运动类型：修复inputType，支持中文输入 -->
+    <EditText
+        android:id="@+id/et_sport_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="请输入运动类型（如：跑步、游泳）"
+        android:inputType="text|textAutoComplete"
+        android:maxLines="1"
+        android:padding="16dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <!-- 运动时长 -->
+    <EditText
+        android:id="@+id/et_duration"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="请输入运动时长（分钟）"
+        android:inputType="number"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <!-- 消耗卡路里 -->
+    <EditText
+        android:id="@+id/et_calorie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="请输入消耗卡路里（大卡）"
+        android:inputType="number"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <!-- 运动日期 -->
+    <EditText
+        android:id="@+id/et_sport_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="请选择运动日期"
+        android:inputType="none"
+        android:focusable="false"
+        android:clickable="true"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <!-- 备注 -->
+    <EditText
+        android:id="@+id/et_remark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="备注（选填）"
+        android:inputType="textMultiLine|textAutoComplete"
+        android:minLines="3"
+        android:gravity="top"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <!-- 保存按钮 -->
+    <Button
+        android:id="@+id/btn_save_record"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="保存记录"
+        android:layout_marginTop="32dp"
+        android:padding="16dp"/>
+
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_action"
+        android:icon="@drawable/ic_nav_action"
+        android:title="动作库" />
+    <item
+        android:id="@+id/nav_record"
+        android:icon="@drawable/ic_nav_record"
+        android:title="运动记录" />
+    <item
+        android:id="@+id/nav_step"
+        android:icon="@drawable/ic_nav_step"
+        android:title="步数统计" />
+    <item
+        android:id="@+id/nav_plan"
+        android:icon="@drawable/ic_nav_plan"
+        android:title="运动计划" />
+    <item
+        android:id="@+id/nav_user"
+        android:icon="@drawable/ic_nav_user"
+        android:title="我的" />
+</menu>

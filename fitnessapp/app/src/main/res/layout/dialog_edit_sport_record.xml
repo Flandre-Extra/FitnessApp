@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <EditText
+        android:id="@+id/et_sport_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="运动类型（如：跑步、游泳）"
+        android:inputType="text"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/et_duration"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="时长（分钟）"
+        android:inputType="number"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/et_calorie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="消耗卡路里"
+        android:inputType="number"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/et_sport_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="运动日期（如：2026-04-05）"
+        android:inputType="date"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/et_remark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="备注（选填）"
+        android:inputType="textMultiLine"
+        android:minLines="2"
+        android:gravity="top"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

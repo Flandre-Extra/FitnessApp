@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 所有权限必须放在application标签外面！！！ -->
+    <!-- 网络权限 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_HEALTH" />
+    <!-- 计步传感器权限 -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <uses-permission android:name="android.permission.BODY_SENSORS" />
+
+    <!-- 声明传感器功能（非必需，但建议添加） -->
+    <uses-feature
+        android:name="android.hardware.sensor.stepcounter"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.sensor.stepdetector"
+        android:required="false" />
+    <!-- application标签：里面只能放Activity、Service等组件，绝对不能放权限！ -->
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FitnessApp"
+        android:usesCleartextTraffic="true">
+
+        <!-- 1. 登录页（启动页，必须第一个） -->
+        <activity
+            android:name=".Activity.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. 注册页 -->
+        <activity
+            android:name=".Activity.RegisterActivity"
+            android:exported="false" />
+
+        <!-- 3. 主页面（底部导航栏） -->
+        <activity
+            android:name=".Activity.MainActivity"
+            android:exported="false" />
+
+        <!-- 4. 运动记录模块 - 新增记录页 -->
+        <activity
+            android:name=".Activity.AddSportRecordActivity"
+            android:exported="false" />
+
+        <!-- 5. 步数统计模块 - 新增记录页 -->
+        <activity
+            android:name=".Activity.AddStepRecordActivity"
+            android:exported="false" />
+
+        <!-- 6. 运动计划模块 - 新增计划页 -->
+        <activity
+            android:name=".Activity.AddSportPlanActivity"
+            android:exported="false" />
+
+        <!-- 7. AI 智能运动方案推荐 -->
+        <activity
+            android:name=".Activity.AiWorkoutRecommendActivity"
+            android:exported="false"
+            android:parentActivityName=".Activity.MainActivity" />
+
+        <service
+            android:name=".service.StepForegroundService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="health" />
+
+        <receiver
+            android:name=".reminder.PlanReminderReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".reminder.BootCompletedReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

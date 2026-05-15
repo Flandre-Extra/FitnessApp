@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- 计划名称 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="计划名称"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="6dp"/>
+
+    <EditText
+        android:id="@+id/et_plan_name"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:hint="输入计划名称"
+        android:inputType="text"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- 运动内容 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="运动内容"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="6dp"/>
+
+    <EditText
+        android:id="@+id/et_sport_content"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="输入运动内容"
+        android:inputType="textMultiLine"
+        android:gravity="top"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- 提醒时间 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="提醒时间"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="6dp"/>
+
+    <EditText
+        android:id="@+id/et_remind_time"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:hint="HH:mm（如：08:00）"
+        android:inputType="time"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- 重复周期 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="重复周期"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="6dp"/>
+
+    <Spinner
+        android:id="@+id/spinner_repeat_cycle"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/et_custom_repeat_days"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:hint="自定义N天，如 3"
+        android:inputType="number"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="12dp"
+        android:visibility="gone"/>
+
+</LinearLayout>

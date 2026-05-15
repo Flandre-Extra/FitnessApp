@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FAFAFA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="添加运动计划"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <EditText
+        android:id="@+id/et_plan_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="请输入计划名称（如：晨跑计划）"
+        android:inputType="text"
+        android:padding="16dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <EditText
+        android:id="@+id/et_sport_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="请输入运动内容（如：跑步30分钟）"
+        android:inputType="textMultiLine"
+        android:minLines="3"
+        android:gravity="top"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <EditText
+        android:id="@+id/et_remind_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="请选择提醒时间"
+        android:inputType="none"
+        android:focusable="false"
+        android:clickable="true"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <Spinner
+        android:id="@+id/spinner_repeat_cycle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <Button
+        android:id="@+id/btn_save_plan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="保存计划"
+        android:layout_marginTop="32dp"
+        android:padding="16dp"/>
+
+</LinearLayout>

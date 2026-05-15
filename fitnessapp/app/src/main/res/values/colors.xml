@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="nav_primary">#0F5B43</color>
+    <color name="nav_primary_dark">#0B4532</color>
+    <color name="nav_neutral">#1F2937</color>
+    <color name="nav_surface">#F7FAF8</color>
+</resources>
